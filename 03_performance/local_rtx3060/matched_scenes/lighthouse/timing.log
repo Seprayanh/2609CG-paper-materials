@@ -1,0 +1,23 @@
+GPS_GPU_ABLATION=G0 /home/rex/cg-experiments/tools/bin/cg-env gps /home/rex/cg-experiments/gpu-ablation-2026-12-10/gps_headless_ablation --model-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/lighthouse --camera-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/lighthouse/cameras.json --set-target-width 1920 --samples-per-pixel 1 --supersampling-factor 2 --jobs /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/lighthouse/jobs.json --out-dir /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/lighthouse
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/lighthouse/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: lighthouse
+[gps-dof] resolution 1920 x 974, fovy 36.3281
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/lighthouse/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 840034
+max_num_weights: 840034, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 210009
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=51 local_bytes=64 shared_bytes=0
+[gps-dof] lighthouse_c030_pinhole: 52.7145 ms (GPU, median), 115024675 points
+[gps-dof] lighthouse_c030_dof16: 69.9371 ms (GPU, median), 116174638 points
+[gps-dof] lighthouse_c030_mbcam48: 64.1983 ms (GPU, median), 115574233 points
+[gps-dof] lighthouse_c038_dof16: 81.2243 ms (GPU, median), 138426338 points
+[gps-dof] lighthouse_c038_mbcam48: 82.6501 ms (GPU, median), 140666375 points
+[gps-dof] lighthouse_c038_pinhole: 64.2703 ms (GPU, median), 128844273 points
+[gps-dof] lighthouse_c028_mbcam48: 68.4737 ms (GPU, median), 113307854 points
+[gps-dof] lighthouse_c028_pinhole: 58.7868 ms (GPU, median), 112605826 points
+[gps-dof] lighthouse_c028_dof16: 75.2271 ms (GPU, median), 115085009 points

@@ -1,0 +1,83 @@
+[
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 58.665985107421875,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c019_pinhole",
+    "points_mean": 126493089.21875
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 75.42681884765625,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c019_dof16",
+    "points_mean": 132148541.8125
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 71.7925796508789,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c019_mbcam48",
+    "points_mean": 130182238.1875
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 59.247615814208984,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c015_dof16",
+    "points_mean": 96848158.90625
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 55.85715103149414,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c015_mbcam48",
+    "points_mean": 91201987.09375
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 46.04006576538086,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c015_pinhole",
+    "points_mean": 88619533.28125
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 77.58643341064453,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c031_mbcam48",
+    "points_mean": 134512777.875
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 63.3702392578125,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c031_pinhole",
+    "points_mean": 131693931.0
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 83.59606170654297,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "auditorium_c031_dof16",
+    "points_mean": 139439356.875
+  }
+]

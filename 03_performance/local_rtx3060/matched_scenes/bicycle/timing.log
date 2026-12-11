@@ -1,0 +1,23 @@
+GPS_GPU_ABLATION=G0 /home/rex/cg-experiments/tools/bin/cg-env gps /home/rex/cg-experiments/gpu-ablation-2026-12-10/gps_headless_ablation --model-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/bicycle --camera-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/bicycle/cameras.json --set-target-width 1920 --samples-per-pixel 1 --supersampling-factor 2 --jobs /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/bicycle/jobs.json --out-dir /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/bicycle
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/bicycle/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: bicycle
+[gps-dof] resolution 1920 x 1276, fovy 39.0965
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/bicycle/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 6131954
+max_num_weights: 6131954, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 1021993
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=51 local_bytes=64 shared_bytes=0
+[gps-dof] bicycle_c000_pinhole: 23.8385 ms (GPU, median), 32726387 points
+[gps-dof] bicycle_c000_dof16: 30.982 ms (GPU, median), 33593574 points
+[gps-dof] bicycle_c000_mbcam48: 29.3076 ms (GPU, median), 33230563 points
+[gps-dof] bicycle_c050_dof16: 34.8191 ms (GPU, median), 48894496 points
+[gps-dof] bicycle_c050_mbcam48: 34.3869 ms (GPU, median), 44336429 points
+[gps-dof] bicycle_c050_pinhole: 24.7972 ms (GPU, median), 43632591 points
+[gps-dof] bicycle_c100_mbcam48: 23.9336 ms (GPU, median), 23535714 points
+[gps-dof] bicycle_c100_pinhole: 20.5292 ms (GPU, median), 23160309 points
+[gps-dof] bicycle_c100_dof16: 24.8812 ms (GPU, median), 23833766 points

@@ -1,0 +1,334 @@
+{
+  "jobs": [
+    {
+      "name": "lighthouse_c030_pinhole",
+      "camera_index": 30,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true
+    },
+    {
+      "name": "lighthouse_c030_dof16",
+      "camera_index": 30,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "dof": {
+        "aperture_radius": 0.0203419477779542,
+        "focus_distance": 1.2581124305725098,
+        "coc_max_px": 0.0
+      }
+    },
+    {
+      "name": "lighthouse_c030_mbcam48",
+      "camera_index": 30,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            -3.3421114282331863,
+            0.27883791286273746,
+            2.127570155884047
+          ],
+          "rotation": [
+            [
+              -0.5318389534950256,
+              0.10838448256254196,
+              0.8398810625076294
+            ],
+            [
+              -0.09406699985265732,
+              0.9780774712562561,
+              -0.18578453361988068
+            ],
+            [
+              -0.8416048884391785,
+              -0.17781254649162292,
+              -0.5099842548370361
+            ]
+          ]
+        },
+        "motion_max_px": 0
+      }
+    },
+    {
+      "name": "lighthouse_c038_dof16",
+      "camera_index": 38,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "dof": {
+        "aperture_radius": 0.02436231606656406,
+        "focus_distance": 1.5067648887634277,
+        "coc_max_px": 0.0
+      }
+    },
+    {
+      "name": "lighthouse_c038_mbcam48",
+      "camera_index": 38,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            0.4580044048786477,
+            -0.29027940950755576,
+            -1.5701972009292864
+          ],
+          "rotation": [
+            [
+              0.9322711825370789,
+              0.023586008697748184,
+              -0.360990434885025
+            ],
+            [
+              0.048514872789382935,
+              0.9807069301605225,
+              0.1893678456544876
+            ],
+            [
+              0.35849225521087646,
+              -0.19405558705329895,
+              0.913140594959259
+            ]
+          ]
+        },
+        "motion_max_px": 0
+      }
+    },
+    {
+      "name": "lighthouse_c038_pinhole",
+      "camera_index": 38,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true
+    },
+    {
+      "name": "lighthouse_c028_mbcam48",
+      "camera_index": 28,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            -2.8752117306121088,
+            -0.023860111888839387,
+            -0.1697608002385155
+          ],
+          "rotation": [
+            [
+              0.4163394570350647,
+              0.06475096195936203,
+              0.9069006443023682
+            ],
+            [
+              -0.10187418013811111,
+              0.9945020079612732,
+              -0.02423718199133873
+            ],
+            [
+              -0.9034838676452637,
+              -0.08229886740446091,
+              0.42064687609672546
+            ]
+          ]
+        },
+        "motion_max_px": 0
+      }
+    },
+    {
+      "name": "lighthouse_c028_pinhole",
+      "camera_index": 28,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true
+    },
+    {
+      "name": "lighthouse_c028_dof16",
+      "camera_index": 28,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "dof": {
+        "aperture_radius": 0.015900873955413286,
+        "focus_distance": 0.983440101146698,
+        "coc_max_px": 0.0
+      }
+    }
+  ]
+}

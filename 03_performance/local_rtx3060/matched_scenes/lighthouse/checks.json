@@ -1,0 +1,105 @@
+{
+  "rows": [
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 30,
+      "mode": "pinhole",
+      "gpu_ms_median": 52.71449661254883,
+      "wall_ms_median": 52.838295,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c030_pinhole.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 30,
+      "mode": "dof16",
+      "gpu_ms_median": 69.93714904785156,
+      "wall_ms_median": 70.09602,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c030_dof16.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 30,
+      "mode": "mbcam48",
+      "gpu_ms_median": 64.19827270507812,
+      "wall_ms_median": 64.300184,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c030_mbcam48.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 38,
+      "mode": "dof16",
+      "gpu_ms_median": 81.22434997558594,
+      "wall_ms_median": 81.380944,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c038_dof16.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 38,
+      "mode": "mbcam48",
+      "gpu_ms_median": 82.65010833740234,
+      "wall_ms_median": 82.729931,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c038_mbcam48.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 38,
+      "mode": "pinhole",
+      "gpu_ms_median": 64.27033233642578,
+      "wall_ms_median": 64.596362,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c038_pinhole.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 28,
+      "mode": "mbcam48",
+      "gpu_ms_median": 68.47369384765625,
+      "wall_ms_median": 68.573762,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c028_mbcam48.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 28,
+      "mode": "pinhole",
+      "gpu_ms_median": 58.78681564331055,
+      "wall_ms_median": 58.942342,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c028_pinhole.json"
+    },
+    {
+      "scene": "lighthouse",
+      "gaussians": 840034,
+      "camera_index": 28,
+      "mode": "dof16",
+      "gpu_ms_median": 75.22713470458984,
+      "wall_ms_median": 75.497275,
+      "gpu_mem_used_mb": 2276.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/lighthouse/lighthouse_c028_dof16.json"
+    }
+  ],
+  "gas_count": 840034,
+  "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040"
+}

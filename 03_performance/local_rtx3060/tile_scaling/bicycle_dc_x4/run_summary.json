@@ -1,0 +1,83 @@
+[
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 29.031200408935547,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c000_pinhole",
+    "points_mean": 52902808.90625
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 36.63974380493164,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c000_dof16",
+    "points_mean": 54011826.53125
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 35.66896057128906,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c000_mbcam48",
+    "points_mean": 53457684.53125
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 33.765377044677734,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c050_dof16",
+    "points_mean": 48909053.15625
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 31.848127365112305,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c050_mbcam48",
+    "points_mean": 44350246.21875
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 24.697856903076172,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c050_pinhole",
+    "points_mean": 43646185.625
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 25.278303146362305,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c100_mbcam48",
+    "points_mean": 30284317.75
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 20.773887634277344,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c100_pinhole",
+    "points_mean": 29830050.875
+  },
+  {
+    "frame_sampler": "ld_fixed_jitter",
+    "gpu_ms_median": 25.68886375427246,
+    "interleave": 2,
+    "interleave_compaction": true,
+    "method": "interleaved",
+    "name": "bicycle_dc_x4_c100_dof16",
+    "points_mean": 30817986.96875
+  }
+]

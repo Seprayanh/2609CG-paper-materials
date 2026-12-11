@@ -1,0 +1,70 @@
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/bicycle/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: bicycle
+[gps-dof] resolution 1920 x 1276, fovy 39.0965
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/bicycle/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 6131954
+max_num_weights: 6131954, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 1021993
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=60 local_bytes=64 shared_bytes=15360
+[gps-dof] bicycle_c000_ours_mbcam48_f64: 29.7226 ms (GPU, median), 33230560 points
+[gps-dof] bicycle_c050_dof16_f01: 34.6144 ms (GPU, median), 49352753 points
+[gps-dof] bicycle_c050_dof16_f02: 34.3788 ms (GPU, median), 48178105 points
+[gps-dof] bicycle_c050_dof16_f04: 35.0822 ms (GPU, median), 48480469 points
+[gps-dof] bicycle_c050_dof16_f08: 34.4402 ms (GPU, median), 49036846 points
+[gps-dof] bicycle_c050_dof16_f16: 34.2897 ms (GPU, median), 48843987 points
+[gps-dof] bicycle_c050_dof16_f32: 34.9809 ms (GPU, median), 48894354 points
+[gps-dof] bicycle_c050_dof16_f64: 34.5334 ms (GPU, median), 48958711 points
+[gps-dof] focus_000: 30.5663 ms (GPU, median), 33673844 points
+[gps-dof] focus_001: 30.3124 ms (GPU, median), 33673673 points
+[gps-dof] focus_002: 30.352 ms (GPU, median), 33673094 points
+[gps-dof] focus_003: 30.6638 ms (GPU, median), 33672956 points
+[gps-dof] focus_004: 30.7456 ms (GPU, median), 33672101 points
+[gps-dof] focus_005: 30.6146 ms (GPU, median), 33670588 points
+[gps-dof] focus_006: 30.2888 ms (GPU, median), 33667113 points
+[gps-dof] focus_007: 30.6656 ms (GPU, median), 33665222 points
+[gps-dof] focus_008: 30.722 ms (GPU, median), 33661263 points
+[gps-dof] focus_009: 30.1965 ms (GPU, median), 33658619 points
+[gps-dof] focus_010: 30.4139 ms (GPU, median), 33654665 points
+[gps-dof] focus_011: 30.3868 ms (GPU, median), 33649004 points
+[gps-dof] focus_012: 30.3892 ms (GPU, median), 33642766 points
+[gps-dof] focus_013: 30.4647 ms (GPU, median), 33635212 points
+[gps-dof] focus_014: 30.2907 ms (GPU, median), 33626984 points
+[gps-dof] focus_015: 30.2202 ms (GPU, median), 33621610 points
+[gps-dof] focus_016: 30.424 ms (GPU, median), 33616862 points
+[gps-dof] focus_017: 30.7589 ms (GPU, median), 33611908 points
+[gps-dof] focus_018: 31.1122 ms (GPU, median), 33609180 points
+[gps-dof] focus_019: 31.075 ms (GPU, median), 33604963 points
+[gps-dof] focus_020: 30.8797 ms (GPU, median), 33606082 points
+[gps-dof] focus_021: 30.7332 ms (GPU, median), 33603488 points
+[gps-dof] focus_022: 31.1501 ms (GPU, median), 33604605 points
+[gps-dof] focus_023: 31.3549 ms (GPU, median), 33602965 points
+[gps-dof] focus_024: 31.447 ms (GPU, median), 33604603 points
+[gps-dof] focus_025: 31.5227 ms (GPU, median), 33603404 points
+[gps-dof] focus_026: 31.3395 ms (GPU, median), 33603254 points
+[gps-dof] focus_027: 31.2791 ms (GPU, median), 33610168 points
+[gps-dof] focus_028: 31.3458 ms (GPU, median), 33612990 points
+[gps-dof] focus_029: 31.444 ms (GPU, median), 33621948 points
+[gps-dof] focus_030: 31.5126 ms (GPU, median), 33626976 points
+[gps-dof] focus_031: 31.6128 ms (GPU, median), 33632756 points
+[gps-dof] focus_032: 31.6529 ms (GPU, median), 33637653 points
+[gps-dof] focus_033: 31.322 ms (GPU, median), 33642896 points
+[gps-dof] focus_034: 31.1869 ms (GPU, median), 33646646 points
+[gps-dof] focus_035: 31.4061 ms (GPU, median), 33642855 points
+[gps-dof] focus_036: 31.5965 ms (GPU, median), 33639356 points
+[gps-dof] focus_037: 31.5761 ms (GPU, median), 33642918 points
+[gps-dof] focus_038: 32.34 ms (GPU, median), 33651989 points
+[gps-dof] focus_039: 31.6773 ms (GPU, median), 33654445 points
+[gps-dof] focus_040: 31.5054 ms (GPU, median), 33655349 points
+[gps-dof] focus_041: 31.5112 ms (GPU, median), 33657888 points
+[gps-dof] focus_042: 31.4767 ms (GPU, median), 33660840 points
+[gps-dof] focus_043: 31.3392 ms (GPU, median), 33668760 points
+[gps-dof] focus_044: 31.2812 ms (GPU, median), 33668809 points
+[gps-dof] focus_045: 31.36 ms (GPU, median), 33670837 points
+[gps-dof] focus_046: 31.4684 ms (GPU, median), 33670832 points
+[gps-dof] focus_047: 31.6058 ms (GPU, median), 33672654 points
+[gps-dof] bicycle_c170_ours_mbobj32_f64: 18.784 ms (GPU, median), 20028993 points

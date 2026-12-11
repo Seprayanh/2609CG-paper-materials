@@ -1,0 +1,14 @@
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/train/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: train
+[gps-dof] resolution 1920 x 1068, fovy 50.1543
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/train/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 1026508
+max_num_weights: 1026508, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 256627
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=60 local_bytes=64 shared_bytes=15360
+[gps-dof] train_c094_ours_mbcam48_f64: 50.6293 ms (GPU, median), 74854067 points

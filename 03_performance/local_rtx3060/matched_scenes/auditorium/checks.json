@@ -1,0 +1,105 @@
+{
+  "rows": [
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 19,
+      "mode": "pinhole",
+      "gpu_ms_median": 58.665985107421875,
+      "wall_ms_median": 58.782939,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c019_pinhole.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 19,
+      "mode": "dof16",
+      "gpu_ms_median": 75.42681884765625,
+      "wall_ms_median": 75.663847,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c019_dof16.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 19,
+      "mode": "mbcam48",
+      "gpu_ms_median": 71.7925796508789,
+      "wall_ms_median": 71.96297,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c019_mbcam48.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 15,
+      "mode": "dof16",
+      "gpu_ms_median": 59.247615814208984,
+      "wall_ms_median": 59.463358,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c015_dof16.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 15,
+      "mode": "mbcam48",
+      "gpu_ms_median": 55.85715103149414,
+      "wall_ms_median": 55.987545,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c015_mbcam48.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 15,
+      "mode": "pinhole",
+      "gpu_ms_median": 46.04006576538086,
+      "wall_ms_median": 46.336837,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c015_pinhole.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 31,
+      "mode": "mbcam48",
+      "gpu_ms_median": 77.58643341064453,
+      "wall_ms_median": 77.763774,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c031_mbcam48.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 31,
+      "mode": "pinhole",
+      "gpu_ms_median": 63.3702392578125,
+      "wall_ms_median": 63.48317,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c031_pinhole.json"
+    },
+    {
+      "scene": "auditorium",
+      "gaussians": 752285,
+      "camera_index": 31,
+      "mode": "dof16",
+      "gpu_ms_median": 83.59606170654297,
+      "wall_ms_median": 83.951968,
+      "gpu_mem_used_mb": 2280.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/auditorium/auditorium_c031_dof16.json"
+    }
+  ],
+  "gas_count": 752285,
+  "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040"
+}

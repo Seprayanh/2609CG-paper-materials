@@ -1,0 +1,23 @@
+GPS_GPU_ABLATION=G0 /home/rex/cg-experiments/tools/bin/cg-env gps /home/rex/cg-experiments/gpu-ablation-2026-12-10/gps_headless_ablation --model-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/auditorium --camera-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/auditorium/cameras.json --set-target-width 1920 --samples-per-pixel 1 --supersampling-factor 2 --jobs /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/auditorium/jobs.json --out-dir /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/auditorium
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/auditorium/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: auditorium
+[gps-dof] resolution 1920 x 1062, fovy 50.2294
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/auditorium/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 752285
+max_num_weights: 752285, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 188072
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=51 local_bytes=64 shared_bytes=0
+[gps-dof] auditorium_c019_pinhole: 58.666 ms (GPU, median), 126493089 points
+[gps-dof] auditorium_c019_dof16: 75.4268 ms (GPU, median), 132148541 points
+[gps-dof] auditorium_c019_mbcam48: 71.7926 ms (GPU, median), 130182238 points
+[gps-dof] auditorium_c015_dof16: 59.2476 ms (GPU, median), 96848158 points
+[gps-dof] auditorium_c015_mbcam48: 55.8572 ms (GPU, median), 91201987 points
+[gps-dof] auditorium_c015_pinhole: 46.0401 ms (GPU, median), 88619533 points
+[gps-dof] auditorium_c031_mbcam48: 77.5864 ms (GPU, median), 134512777 points
+[gps-dof] auditorium_c031_pinhole: 63.3702 ms (GPU, median), 131693931 points
+[gps-dof] auditorium_c031_dof16: 83.5961 ms (GPU, median), 139439356 points

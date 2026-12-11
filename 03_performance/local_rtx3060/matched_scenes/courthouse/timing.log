@@ -1,0 +1,23 @@
+GPS_GPU_ABLATION=G0 /home/rex/cg-experiments/tools/bin/cg-env gps /home/rex/cg-experiments/gpu-ablation-2026-12-10/gps_headless_ablation --model-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/courthouse --camera-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/courthouse/cameras.json --set-target-width 1920 --samples-per-pixel 1 --supersampling-factor 2 --jobs /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/courthouse/jobs.json --out-dir /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/courthouse
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/courthouse/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: courthouse
+[gps-dof] resolution 1920 x 1065, fovy 50.0368
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/courthouse/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 626449
+max_num_weights: 626449, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 156613
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=51 local_bytes=64 shared_bytes=0
+[gps-dof] courthouse_c058_pinhole: 68.1451 ms (GPU, median), 142590031 points
+[gps-dof] courthouse_c058_dof16: 86.782 ms (GPU, median), 144110883 points
+[gps-dof] courthouse_c058_mbcam48: 80.8867 ms (GPU, median), 143403257 points
+[gps-dof] courthouse_c087_dof16: 76.4549 ms (GPU, median), 110866920 points
+[gps-dof] courthouse_c087_mbcam48: 69.4518 ms (GPU, median), 110272452 points
+[gps-dof] courthouse_c087_pinhole: 60.3136 ms (GPU, median), 109704971 points
+[gps-dof] courthouse_c072_mbcam48: 67.4161 ms (GPU, median), 106533446 points
+[gps-dof] courthouse_c072_pinhole: 56.4132 ms (GPU, median), 103223456 points
+[gps-dof] courthouse_c072_dof16: 69.0719 ms (GPU, median), 104576238 points

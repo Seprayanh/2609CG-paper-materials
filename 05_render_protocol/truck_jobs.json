@@ -1,0 +1,434 @@
+{
+  "jobs": [
+    {
+      "name": "truck_c131_ours_mbcam48_f64",
+      "camera_index": 131,
+      "frames": 64,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    },
+    {
+      "name": "truck_c131_mbcam48_f01",
+      "camera_index": 131,
+      "frames": 1,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    },
+    {
+      "name": "truck_c131_mbcam48_f02",
+      "camera_index": 131,
+      "frames": 2,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    },
+    {
+      "name": "truck_c131_mbcam48_f04",
+      "camera_index": 131,
+      "frames": 4,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    },
+    {
+      "name": "truck_c131_mbcam48_f08",
+      "camera_index": 131,
+      "frames": 8,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    },
+    {
+      "name": "truck_c131_mbcam48_f16",
+      "camera_index": 131,
+      "frames": 16,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    },
+    {
+      "name": "truck_c131_mbcam48_f32",
+      "camera_index": 131,
+      "frames": 32,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    },
+    {
+      "name": "truck_c131_mbcam48_f64",
+      "camera_index": 131,
+      "frames": 64,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.722341609901043,
+            -0.122436301475826,
+            2.3356897379528903
+          ],
+          "rotation": [
+            [
+              -0.23405319980843392,
+              0.13952066378672265,
+              -0.9621606331771976
+            ],
+            [
+              -0.08533383973606828,
+              0.9828817968326633,
+              0.1632835241256574
+            ],
+            [
+              0.968471597650304,
+              0.12032189256950467,
+              -0.2181407956187018
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    }
+  ],
+  "resolved": {
+    "truck_c131_ours_mbcam48": {
+      "median_depth": 7.0259852165444645,
+      "camera_shift_world": 0.2973899418905073
+    }
+  }
+}

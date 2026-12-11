@@ -1,0 +1,63 @@
+{
+  "jobs": [
+    {
+      "name": "train_c094_ours_mbcam48_f64",
+      "camera_index": 94,
+      "frames": 64,
+      "warmup_frames": 4,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": true,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            4.064472426069462,
+            0.12862980411570196,
+            1.132691758227315
+          ],
+          "rotation": [
+            [
+              0.06044147076642315,
+              -0.059273136459891546,
+              -0.9964103190482317
+            ],
+            [
+              0.11258871988896026,
+              0.9922697333852927,
+              -0.05219728308298612
+            ],
+            [
+              0.9918016983073566,
+              -0.10902968174624386,
+              0.06664772864063653
+            ]
+          ]
+        },
+        "motion_max_px": 0.0
+      }
+    }
+  ],
+  "resolved": {
+    "train_c094_ours_mbcam48": {
+      "median_depth": 4.369400644423439,
+      "camera_shift_world": 0.18378884268795745
+    }
+  }
+}

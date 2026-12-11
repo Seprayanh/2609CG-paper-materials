@@ -1,0 +1,21 @@
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/truck/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: truck
+[gps-dof] resolution 1920 x 1070, fovy 50.5132
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/truck/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 2541226
+max_num_weights: 2541226, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 635307
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=60 local_bytes=64 shared_bytes=15360
+[gps-dof] truck_c131_ours_mbcam48_f64: 35.7609 ms (GPU, median), 50010719 points
+[gps-dof] truck_c131_mbcam48_f01: 35.414 ms (GPU, median), 50006415 points
+[gps-dof] truck_c131_mbcam48_f02: 35.3154 ms (GPU, median), 50008522 points
+[gps-dof] truck_c131_mbcam48_f04: 35.0249 ms (GPU, median), 50011130 points
+[gps-dof] truck_c131_mbcam48_f08: 36.2916 ms (GPU, median), 50011701 points
+[gps-dof] truck_c131_mbcam48_f16: 35.4058 ms (GPU, median), 50011068 points
+[gps-dof] truck_c131_mbcam48_f32: 35.7734 ms (GPU, median), 50010208 points
+[gps-dof] truck_c131_mbcam48_f64: 35.4846 ms (GPU, median), 50010719 points

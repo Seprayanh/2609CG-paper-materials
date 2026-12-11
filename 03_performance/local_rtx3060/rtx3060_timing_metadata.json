@@ -1,0 +1,12 @@
+{
+  "uuid": "GPU-d8b292ab-25e4-c0b5-18ba-540fbbe1e933",
+  "name": "NVIDIA GeForce RTX 3060",
+  "total_gpu_mib": 12288,
+  "free_gpu_mib": 10802,
+  "available_host_gib": 7.176177978515625,
+  "total_host_gib": 7.700290679931641,
+  "total_swap_gib": 2.0,
+  "driver": "610.88",
+  "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+  "gpu_ablation_mode": "G0"
+}

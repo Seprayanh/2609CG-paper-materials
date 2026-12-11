@@ -1,0 +1,16 @@
+{
+  "status": "skipped_preflight",
+  "available": {
+    "uuid": "GPU-d8b292ab-25e4-c0b5-18ba-540fbbe1e933",
+    "name": "NVIDIA GeForce RTX 3060",
+    "total_gpu_mib": 12288,
+    "free_gpu_mib": 10942,
+    "available_host_gib": 7.208194732666016,
+    "total_host_gib": 7.700290679931641,
+    "total_swap_gib": 2.0,
+    "driver": "610.88"
+  },
+  "required_host_gib": 24.0,
+  "required_gpu_gib": 13.0,
+  "cpu_gaussian_records_gib": 21.564083456993103
+}

@@ -1,0 +1,105 @@
+{
+  "rows": [
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 58,
+      "mode": "pinhole",
+      "gpu_ms_median": 68.14514923095703,
+      "wall_ms_median": 68.369531,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c058_pinhole.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 58,
+      "mode": "dof16",
+      "gpu_ms_median": 86.78195190429688,
+      "wall_ms_median": 87.00533,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c058_dof16.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 58,
+      "mode": "mbcam48",
+      "gpu_ms_median": 80.88665771484375,
+      "wall_ms_median": 80.961873,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c058_mbcam48.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 87,
+      "mode": "dof16",
+      "gpu_ms_median": 76.45491027832031,
+      "wall_ms_median": 76.53018,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c087_dof16.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 87,
+      "mode": "mbcam48",
+      "gpu_ms_median": 69.45177459716797,
+      "wall_ms_median": 69.451344,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c087_mbcam48.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 87,
+      "mode": "pinhole",
+      "gpu_ms_median": 60.3135986328125,
+      "wall_ms_median": 60.420535,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c087_pinhole.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 72,
+      "mode": "mbcam48",
+      "gpu_ms_median": 67.41606140136719,
+      "wall_ms_median": 67.648346,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c072_mbcam48.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 72,
+      "mode": "pinhole",
+      "gpu_ms_median": 56.413185119628906,
+      "wall_ms_median": 56.539689,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c072_pinhole.json"
+    },
+    {
+      "scene": "courthouse",
+      "gaussians": 626449,
+      "camera_index": 72,
+      "mode": "dof16",
+      "gpu_ms_median": 69.07186889648438,
+      "wall_ms_median": 69.317823,
+      "gpu_mem_used_mb": 2268.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/courthouse/courthouse_c072_dof16.json"
+    }
+  ],
+  "gas_count": 626449,
+  "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040"
+}

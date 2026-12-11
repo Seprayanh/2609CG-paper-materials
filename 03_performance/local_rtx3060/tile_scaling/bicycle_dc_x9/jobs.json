@@ -1,0 +1,334 @@
+{
+  "jobs": [
+    {
+      "name": "bicycle_dc_x9_c000_pinhole",
+      "camera_index": 0,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true
+    },
+    {
+      "name": "bicycle_dc_x9_c000_dof16",
+      "camera_index": 0,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "dof": {
+        "aperture_radius": 0.06963433870422134,
+        "focus_distance": 5.213423689163706,
+        "coc_max_px": 0
+      }
+    },
+    {
+      "name": "bicycle_dc_x9_c000_mbcam48",
+      "camera_index": 0,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            -2.914150914215276,
+            1.4229073503811511,
+            -2.3336056067775734
+          ],
+          "rotation": [
+            [
+              0.6356840663395591,
+              -0.03804422066319289,
+              0.7710112872559864
+            ],
+            [
+              0.1589352827320079,
+              0.9838365806164537,
+              -0.08249338484885187
+            ],
+            [
+              -0.7554107119341767,
+              0.17498062725643193,
+              0.6314558071472982
+            ]
+          ]
+        },
+        "motion_max_px": 0
+      }
+    },
+    {
+      "name": "bicycle_dc_x9_c050_dof16",
+      "camera_index": 50,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "dof": {
+        "aperture_radius": 0.1765522867963429,
+        "focus_distance": 13.218218072978988,
+        "coc_max_px": 0
+      }
+    },
+    {
+      "name": "bicycle_dc_x9_c050_mbcam48",
+      "camera_index": 50,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            3.9292914406338855,
+            0.9299156259190404,
+            -0.01706405243422865
+          ],
+          "rotation": [
+            [
+              0.10435453994932226,
+              -0.28168906598124127,
+              -0.9538141328888877
+            ],
+            [
+              -0.24647357734965245,
+              0.921807239586735,
+              -0.29920258808029776
+            ],
+            [
+              0.9635148704926302,
+              0.266313129890547,
+              0.026765858616349624
+            ]
+          ]
+        },
+        "motion_max_px": 0
+      }
+    },
+    {
+      "name": "bicycle_dc_x9_c050_pinhole",
+      "camera_index": 50,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true
+    },
+    {
+      "name": "bicycle_dc_x9_c100_mbcam48",
+      "camera_index": 100,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "motion": {
+        "shutter_open_camera": {
+          "position": [
+            2.982735399857014,
+            0.8889173024332373,
+            -2.918724723022194
+          ],
+          "rotation": [
+            [
+              0.7608142146675091,
+              0.23307402648567208,
+              -0.6056717171352957
+            ],
+            [
+              -0.19325091858679794,
+              0.9723092147413093,
+              0.131411085508406
+            ],
+            [
+              0.6195287025031367,
+              0.017067193878756357,
+              0.7847884413444716
+            ]
+          ]
+        },
+        "motion_max_px": 0
+      }
+    },
+    {
+      "name": "bicycle_dc_x9_c100_pinhole",
+      "camera_index": 100,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true
+    },
+    {
+      "name": "bicycle_dc_x9_c100_dof16",
+      "camera_index": 100,
+      "frames": 32,
+      "warmup_frames": 8,
+      "seed": 17,
+      "supersampling_factor": 2,
+      "occlusion_culling": false,
+      "hierarchical_culling": true,
+      "reduce_point_count": true,
+      "unbiased_2d_splatting": true,
+      "scale_alpha_cutoff": true,
+      "profile_stages": false,
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "save_pfm": false,
+      "save_png": false,
+      "save_depth": false,
+      "method": "interleaved",
+      "interleave": 2,
+      "frame_sampler": "ld_fixed_jitter",
+      "interleave_compaction": true,
+      "dof": {
+        "aperture_radius": 0.06038771989279232,
+        "focus_distance": 4.521142517931036,
+        "coc_max_px": 0
+      }
+    }
+  ]
+}

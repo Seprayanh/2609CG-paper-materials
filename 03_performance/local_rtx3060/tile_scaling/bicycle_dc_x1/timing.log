@@ -1,0 +1,23 @@
+GPS_GPU_ABLATION=G0 /home/rex/cg-experiments/tools/bin/cg-env gps /home/rex/cg-experiments/gpu-ablation-2026-12-10/gps_headless_ablation --model-path /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/synthetic/bicycle_dc_x1 --camera-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/bicycle/cameras.json --set-target-width 1920 --samples-per-pixel 1 --supersampling-factor 2 --jobs /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/tile_scaling/bicycle_dc_x1/jobs.json --out-dir /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/tile_scaling/bicycle_dc_x1 --sort-morton-order
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/synthetic/bicycle_dc_x1/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: bicycle_dc_x1
+[gps-dof] resolution 1920 x 1276, fovy 39.0965
+Loading file: /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/synthetic/bicycle_dc_x1/point_cloud/iteration_30000/point_cloud.ply
+Warning: PLY has no f_rest fields -> higher-order SH coefficients will be zero.
+Sorting morton order
+is pre-sorted: false
+Loaded Gaussian Count: 6131954
+max_num_weights: 6131954, max_num_samples: 250000000
+Number of nodes in tree: 1021993
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=51 local_bytes=64 shared_bytes=0
+[gps-dof] bicycle_dc_x1_c000_pinhole: 16.633 ms (GPU, median), 32709008 points
+[gps-dof] bicycle_dc_x1_c000_dof16: 20.4145 ms (GPU, median), 33594181 points
+[gps-dof] bicycle_dc_x1_c000_mbcam48: 20.0489 ms (GPU, median), 33231240 points
+[gps-dof] bicycle_dc_x1_c050_dof16: 28.5399 ms (GPU, median), 48894464 points
+[gps-dof] bicycle_dc_x1_c050_mbcam48: 26.4517 ms (GPU, median), 44336534 points
+[gps-dof] bicycle_dc_x1_c050_pinhole: 20.6316 ms (GPU, median), 43632269 points
+[gps-dof] bicycle_dc_x1_c100_mbcam48: 16.4524 ms (GPU, median), 23536533 points
+[gps-dof] bicycle_dc_x1_c100_pinhole: 13.993 ms (GPU, median), 23132735 points
+[gps-dof] bicycle_dc_x1_c100_dof16: 16.8018 ms (GPU, median), 23834355 points

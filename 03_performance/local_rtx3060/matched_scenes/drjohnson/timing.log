@@ -1,0 +1,23 @@
+GPS_GPU_ABLATION=G0 /home/rex/cg-experiments/tools/bin/cg-env gps /home/rex/cg-experiments/gpu-ablation-2026-12-10/gps_headless_ablation --model-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/drjohnson --camera-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/drjohnson/cameras.json --set-target-width 1920 --samples-per-pixel 1 --supersampling-factor 2 --jobs /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/drjohnson/jobs.json --out-dir /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/drjohnson
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/drjohnson/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: drjohnson
+[gps-dof] resolution 1920 x 1263, fovy 45.8762
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/drjohnson/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 3405153
+max_num_weights: 3405153, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 851289
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=51 local_bytes=64 shared_bytes=0
+[gps-dof] drjohnson_c041_pinhole: 23.04 ms (GPU, median), 30264231 points
+[gps-dof] drjohnson_c041_dof16: 30.1845 ms (GPU, median), 31457846 points
+[gps-dof] drjohnson_c041_mbcam48: 28.8686 ms (GPU, median), 30956360 points
+[gps-dof] drjohnson_c234_dof16: 35.1826 ms (GPU, median), 43607744 points
+[gps-dof] drjohnson_c234_mbcam48: 36.7206 ms (GPU, median), 45073871 points
+[gps-dof] drjohnson_c234_pinhole: 30.4937 ms (GPU, median), 42778125 points
+[gps-dof] drjohnson_c124_mbcam48: 47.8872 ms (GPU, median), 68565263 points
+[gps-dof] drjohnson_c124_pinhole: 40.9928 ms (GPU, median), 65370359 points
+[gps-dof] drjohnson_c124_dof16: 48.2099 ms (GPU, median), 66212358 points

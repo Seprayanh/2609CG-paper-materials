@@ -1,0 +1,23 @@
+GPS_GPU_ABLATION=G0 /home/rex/cg-experiments/tools/bin/cg-env gps /home/rex/cg-experiments/gpu-ablation-2026-12-10/gps_headless_ablation --model-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/playroom --camera-path /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/playroom/cameras.json --set-target-width 1920 --samples-per-pixel 1 --supersampling-factor 2 --jobs /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/playroom/jobs.json --out-dir /mnt/c/Users/rex/Desktop/CG/paper_materials_2026-12-10/03_performance/local_rtx3060/matched_scenes/playroom
+[gps-dof] CUDA device 0: NVIDIA GeForce RTX 3060
+Auto-selected model: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/playroom/point_cloud/iteration_30000/point_cloud.ply
+Loaded model: playroom
+[gps-dof] resolution 1920 x 1264, fovy 43.5955
+Loading file: /mnt/c/Users/rex/Desktop/CG/Graphics/data/models/playroom/point_cloud/iteration_30000/point_cloud.ply
+is pre-sorted: false
+Loaded Gaussian Count: 2546116
+max_num_weights: 2546116, max_num_samples: 250000000
+BVH and vertex buffer released.
+Sorted Gaussians.
+Number of nodes in tree: 636529
+GPU_ABLATION preprocess registers=40 local_bytes=64 shared_bytes=0
+GPU_ABLATION splat registers=51 local_bytes=64 shared_bytes=0
+[gps-dof] playroom_c117_pinhole: 37.59 ms (GPU, median), 64742848 points
+[gps-dof] playroom_c117_dof16: 46.4649 ms (GPU, median), 65395123 points
+[gps-dof] playroom_c117_mbcam48: 45.6571 ms (GPU, median), 65505451 points
+[gps-dof] playroom_c165_dof16: 41.6942 ms (GPU, median), 57146870 points
+[gps-dof] playroom_c165_mbcam48: 43.0977 ms (GPU, median), 57277965 points
+[gps-dof] playroom_c165_pinhole: 36.479 ms (GPU, median), 55664909 points
+[gps-dof] playroom_c058_mbcam48: 43.7361 ms (GPU, median), 65334936 points
+[gps-dof] playroom_c058_pinhole: 33.2913 ms (GPU, median), 55341444 points
+[gps-dof] playroom_c058_dof16: 40.1531 ms (GPU, median), 56971509 points

@@ -1,0 +1,105 @@
+{
+  "rows": [
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 117,
+      "mode": "pinhole",
+      "gpu_ms_median": 37.58995056152344,
+      "wall_ms_median": 37.665745,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c117_pinhole.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 117,
+      "mode": "dof16",
+      "gpu_ms_median": 46.46486282348633,
+      "wall_ms_median": 46.74108,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c117_dof16.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 117,
+      "mode": "mbcam48",
+      "gpu_ms_median": 45.65708923339844,
+      "wall_ms_median": 45.748203,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c117_mbcam48.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 165,
+      "mode": "dof16",
+      "gpu_ms_median": 41.69420623779297,
+      "wall_ms_median": 41.896298,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c165_dof16.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 165,
+      "mode": "mbcam48",
+      "gpu_ms_median": 43.09772872924805,
+      "wall_ms_median": 43.18937,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c165_mbcam48.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 165,
+      "mode": "pinhole",
+      "gpu_ms_median": 36.47897720336914,
+      "wall_ms_median": 36.602008,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c165_pinhole.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 58,
+      "mode": "mbcam48",
+      "gpu_ms_median": 43.73606491088867,
+      "wall_ms_median": 43.851123,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c058_mbcam48.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 58,
+      "mode": "pinhole",
+      "gpu_ms_median": 33.29132843017578,
+      "wall_ms_median": 33.349313,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c058_pinhole.json"
+    },
+    {
+      "scene": "playroom",
+      "gaussians": 2546116,
+      "camera_index": 58,
+      "mode": "dof16",
+      "gpu_ms_median": 40.1530876159668,
+      "wall_ms_median": 40.251154,
+      "gpu_mem_used_mb": 2492.5,
+      "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040",
+      "report": "matched_scenes/playroom/playroom_c058_dof16.json"
+    }
+  ],
+  "gas_count": 2546116,
+  "binary_sha256": "cea5af6746541220e9bc6ec0b274fcaf2dcde20b6f1ae7869d3521ab0fb7f040"
+}
